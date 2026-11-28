@@ -1,0 +1,5 @@
+node_modules/
+.env
+kubeconfig-jenkins.yaml
+*.log
+.DS_Store

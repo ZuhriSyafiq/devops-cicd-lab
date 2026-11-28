@@ -1,0 +1,13 @@
+{
+  "name": "devops-demo-app",
+  "version": "1.0.0",
+  "description": "Demo Node.js web app for end-to-end DevOps CI/CD lab",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
