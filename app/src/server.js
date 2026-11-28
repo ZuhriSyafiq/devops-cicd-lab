@@ -7,7 +7,7 @@ function getAppInfo() {
     app: pkg.name,
     version: process.env.APP_VERSION || pkg.version,
     environment: process.env.APP_ENV || 'local',
-    message: process.env.APP_MESSAGE || 'Halo dari DevOps Pipeline!',
+    message: process.env.APP_MESSAGE || 'Versi 2 - Auto Deploy via Jenkins & Kubernetes!',
     podName: os.hostname(),
     nodeVersion: process.version,
     uptimeSeconds: Math.floor(process.uptime()),
